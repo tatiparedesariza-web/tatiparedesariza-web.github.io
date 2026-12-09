@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://tatiparedesariza-web.github.io/sitemap.xml
